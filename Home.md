@@ -10,3 +10,5 @@ Currently it "only" supports MQ in - MQ out in a good way, but could fairly easi
 
 For an overview of how to conceptually use this in a project, check out the presentation included both as powerpoint and pdf in the source tree.
 [Presentation PDF](https://github.com/Eventfully/mqsieventcollector/blob/develop/src/dist/docs/presentation.pdf)
+
+Apart from that the documentation is still lagging a bit behind as always...
